@@ -53,6 +53,7 @@ As long as you can break the solution of the problem into mapper & reducer, you 
 ## YARN - Yet Another Resource Negotiator
 1. YARN manages resources of Hadoop cluster. Multiple MapReduce Jobs can be running in Hadoop cluster. YARN manages multiple map-reduce jobs running on the cluster.
 2. YARN monitors for failure & assigns new node when others fail.
+3. It finds where & how to execute map-reduce
 
  
 
