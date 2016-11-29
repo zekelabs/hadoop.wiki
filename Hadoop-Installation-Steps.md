@@ -35,3 +35,14 @@
   `trace                view and modify Hadoop tracing settings`
 
 `Most commands print help when invoked w/o parameters.`
+
+
+ ###bin
+ This directory will contain all hadoop, yarn & mapred commands.
+
+ ###sbin
+ All startup images to start hdfs, yarn
+
+ ###share
+ This contain example mapreduce
+
