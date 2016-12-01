@@ -46,3 +46,8 @@
  ###share
  This contain example mapreduce
 
+#In etc/hadoop/hadoop-env.sh
+export JAVA_HOME='/usr/lib/jvm/java-8-oracle'
+export HADOOP_CONF_DIR='/home/vasanthi/Downloads/hadoop-2.7.3/etc/hadoop'
+
+
