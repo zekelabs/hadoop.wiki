@@ -10,23 +10,23 @@
 
 * Add the Cloudera Director repository to the package manager:
     
-    cd /etc/apt/sources.list.d/
-    sudo curl "http://archive.cloudera.com/director/ubuntu/trusty/amd64/director/cloudera-director.list" -O
+    `cd /etc/apt/sources.list.d/`
+    `sudo curl "http://archive.cloudera.com/director/ubuntu/trusty/amd64/director/cloudera-director.list" -O`
 
 * Add the signing key:
 
-    sudo curl -s "http://archive.cloudera.com/director/ubuntu/trusty/amd64/director/archive.key" | sudo apt-key add -
+    `sudo curl -s "http://archive.cloudera.com/director/ubuntu/trusty/amd64/director/archive.key" | sudo apt-key add -`
 
 * Install Cloudera Director server by running the following command:
     
-    sudo apt-get update
-    sudo apt-get install cloudera-director-server cloudera-director-client
+    `sudo apt-get update`
+    `sudo apt-get install cloudera-director-server cloudera-director-client`
 
 * Start the Cloudera Director server by running the following command:
    
-    sudo service cloudera-director-server start
+    `sudo service cloudera-director-server start`
     
 * Save the existing firewall rules and disable the firewall:
 
-    sudo iptables-save > ~/firewall.rules
-    sudo service ufw stop
+    `sudo iptables-save > ~/firewall.rules`
+    `sudo service ufw stop`
