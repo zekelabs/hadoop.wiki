@@ -1,0 +1,3 @@
+With Cloudera Director, you can run production-ready Apache Hadoop clusters on Amazon Web Services, Microsoft Azure, or Google Cloud Platform—only paying for what you use.
+
+A SOCKS proxy server allows a client (such as your web browser) to connect directly and securely to a server (such as your Cloudera Director server web UI) and, from there, to the web UIs on other IP addresses and ports in the same subnet, including the Cloudera Manager and Hue web UIs. 
